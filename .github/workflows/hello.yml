@@ -1,0 +1,12 @@
+# Stage 1: the smallest possible scheduled workflow.
+name: hello
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hello world"
